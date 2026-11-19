@@ -79,16 +79,16 @@ The model performance could be improved by:
 
 | Evidence | Screenshot |
 | --- | --- |
-| Dataset examples and story lengths | ![Dataset exploration](<screenshots/L3 ss1.png>) |
-| Vocabulary and tokenization | ![Tokenization](<screenshots/L3 ss2.png>) |
-| Input and target sequences | ![Training sequences](<screenshots/L3 ss3.png>) |
-| Transformer architecture | ![Model architecture](<screenshots/L3 ss4.png>) |
-| Training and validation loss | ![Loss graph](<screenshots/L3 ss5.png>) |
-| Validation loss and perplexity | ![Evaluation](<screenshots/L3 ss6.png>) |
-| Generated text from original model | ![Original generation](<screenshots/L3 ss7.png>) |
-| Saved model files | ![Saved model](<screenshots/L3 ss8.png>) |
-| Model experiment comparison | ![Experiment comparison](<screenshots/L3 ss9.png>) |
-| Generated text from experiment model | ![Experiment generation](<screenshots/L3 ss10.png>) |
+| TinyStories samples and dataset statistics | ![Dataset samples](<screenshots/L3 ss1.png>) |
+| TinyStories text-length distribution | ![Text-length graph](<screenshots/L3 ss2.png>) |
+| Vocabulary size and character-level tokenization | ![Tokenization](<screenshots/L3 ss3.png>) |
+| Input and target sequences for next-character prediction | ![Training sequences](<screenshots/L3 ss4.png>) |
+| Transformer architecture and parameter count | ![Model architecture](<screenshots/L3 ss5.png>) |
+| Training and validation loss graph | ![Loss graph](<screenshots/L3 ss6.png>) |
+| Original model validation loss and perplexity | ![Original evaluation](<screenshots/L3 ss7.png>) |
+| Generated text from the original two-layer model | ![Original generation](<screenshots/L3 ss8.png>) |
+| Two-layer versus one-layer comparison and experiment output | ![Experiment comparison](<screenshots/L3 ss9.png>) |
+| Confirmation that models and results were saved | ![Saved files](<screenshots/L3 ss10.png>) |
 
 ## Learning outcomes
 
