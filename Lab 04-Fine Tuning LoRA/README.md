@@ -82,13 +82,13 @@ One limitation is that the dataset was small. More question-answer pairs, more t
 
 | Evidence | Screenshot |
 | --- | --- |
-| GPU name and memory | ![GPU check](<screenshots/L4 ss1.png>) |
-| Computer-shop dataset | ![Dataset](<screenshots/L4 ss2.png>) |
-| Original base-model answers | ![Base model answers](<screenshots/L4 ss3.png>) |
-| Fine-tuning output and loss values | ![Training](<screenshots/L4 ss4.png>) |
-| Fine-tuning loss graph and fine-tuned answer | ![Loss graph](<screenshots/L4 ss5.png>) |
-| Base-model and fine-tuned-model comparison | ![Comparison](<screenshots/L4 ss6.png>) |
-| Saved adapter and result files | ![Saved files](<screenshots/L4 ss8.png>) |
+| GPU check: Tesla T4 with 14.56 GB memory | ![GPU check](<screenshots/L4 ss1.png>) |
+| Computer-shop dataset: 30 question-answer pairs | ![Dataset](<screenshots/L4 ss2.png>) |
+| Original base-model answers before fine-tuning | ![Base model answers](<screenshots/L4 ss3.png>) |
+| QLoRA training completed: training and validation loss values | ![Training](<screenshots/L4 ss4.png>) |
+| Fine-tuned-model output and QLoRA loss graph | ![Fine-tuned output and loss graph](<screenshots/L4 ss5.png>) |
+| Direct comparison: base-model versus fine-tuned-model answers | ![Comparison](<screenshots/L4 ss6.png>) |
+| Confirmation that Lab 04 files were saved | ![Saved files](<screenshots/L4 ss8.png>) |
 
 ## Learning outcomes
 
