@@ -1,0 +1,17 @@
+[
+    {
+        "question": "What should I check before buying a laptop for university?",
+        "base_model_answer": "When purchasing a laptop for university, it's important to consider several factors that can impact your academic experience and the overall cost-effectiveness of the purchase. Here are some key points to consider:\n\n1. **Screen Size and Display Quality:**\n   - The screen size is crucial as it affects how much you can see on the screen at once. A larger screen (e.g., 13-inch or 15-inch) provides better visual clarity.\n   - Display quality includes resolution, refresh rate",
+        "fine_tuned_answer": "Check the battery life, screen size, and processor speed."
+    },
+    {
+        "question": "How can I make my slow laptop faster?",
+        "base_model_answer": "As an AI language model, I don't have the capability to make your laptop faster or any other device for that matter. However, there are some general tips you can follow to improve the performance of your laptop:\n\n1. Update your operating system: Make sure your laptop is running the latest version of Windows 10 or macOS Mojave.\n\n2. Optimize your settings: Adjust your display settings, such as brightness and contrast, to optimize the use of your screen.\n\n3. Use the right",
+        "fine_tuned_answer": "Try upgrading your RAM."
+    },
+    {
+        "question": "What should I do to keep my laptop safe from malware?",
+        "base_model_answer": "To keep your laptop safe from malware, you can take the following steps:\n\n1. Install and update antivirus software: Ensure that your laptop is equipped with an up-to-date and reputable antivirus software.\n\n2. Use strong passwords: Use strong, unique passwords for all accounts on your laptop.\n\n3. Keep your operating system updated: Regularly update your operating system to the latest security patches.\n\n4. Avoid opening suspicious emails or files: Be cautious when opening any email or file attachments from unknown sources.\n\n5",
+        "fine_tuned_answer": "Change your passwords frequently and use strong, unique passwords for each account."
+    }
+]

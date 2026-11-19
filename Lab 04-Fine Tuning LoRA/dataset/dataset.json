@@ -1,0 +1,122 @@
+[
+    {
+        "question": "What does RAM do in a computer?",
+        "answer": "RAM temporarily stores data that the computer is actively using. More RAM helps a computer run more programs smoothly at the same time."
+    },
+    {
+        "question": "What is the difference between an HDD and an SSD?",
+        "answer": "An HDD uses spinning disks and is usually cheaper with larger storage. An SSD has no moving parts, starts faster, and gives better overall performance."
+    },
+    {
+        "question": "How much RAM is suitable for a student laptop?",
+        "answer": "A student laptop should usually have at least 8 GB of RAM. Sixteen GB is better for programming, editing, and running multiple applications."
+    },
+    {
+        "question": "What should I consider before buying a laptop?",
+        "answer": "Consider your budget, intended tasks, processor, RAM, storage, battery life, screen size, weight, and warranty."
+    },
+    {
+        "question": "Is an SSD important for a laptop?",
+        "answer": "Yes. An SSD makes a laptop start faster, opens applications quickly, and improves everyday performance."
+    },
+    {
+        "question": "What is a graphics card?",
+        "answer": "A graphics card processes images, video, games, and visual tasks. Dedicated graphics cards are useful for gaming, design, video editing, and machine learning."
+    },
+    {
+        "question": "What does CPU mean?",
+        "answer": "CPU means Central Processing Unit. It is the main processor that performs instructions and calculations in a computer."
+    },
+    {
+        "question": "How can I improve a slow computer?",
+        "answer": "You can remove unnecessary startup programs, free storage space, update software, scan for malware, add RAM, or replace an HDD with an SSD."
+    },
+    {
+        "question": "What is the purpose of a motherboard?",
+        "answer": "The motherboard connects the processor, RAM, storage, graphics card, and other components so they can communicate with each other."
+    },
+    {
+        "question": "What is the difference between Windows Home and Windows Pro?",
+        "answer": "Windows Pro includes extra business features such as BitLocker encryption, Remote Desktop hosting, and advanced management tools. Windows Home is suitable for most personal users."
+    },
+    {
+        "question": "Why does my laptop become hot?",
+        "answer": "A laptop can become hot because of heavy programs, blocked air vents, dust, old thermal paste, or a failing cooling fan."
+    },
+    {
+        "question": "What is antivirus software?",
+        "answer": "Antivirus software helps detect, block, and remove harmful software such as viruses, ransomware, and spyware."
+    },
+    {
+        "question": "Can I upgrade laptop RAM?",
+        "answer": "Some laptops allow RAM upgrades, but others have RAM permanently attached to the motherboard. Check the laptop specifications before buying RAM."
+    },
+    {
+        "question": "What is cloud storage?",
+        "answer": "Cloud storage saves files on online servers so they can be accessed from different devices. Examples include Google Drive, OneDrive, and Dropbox."
+    },
+    {
+        "question": "Why should I back up my files?",
+        "answer": "Backups protect important files if your laptop is lost, damaged, infected by malware, or experiences a hardware failure."
+    },
+    {
+        "question": "What is a USB-C port?",
+        "answer": "USB-C is a small reversible connection used for charging, data transfer, displays, and accessories. Its supported features depend on the device."
+    },
+    {
+        "question": "What does Wi-Fi 6 mean?",
+        "answer": "Wi-Fi 6 is a newer wireless standard that can improve speed, capacity, and performance when many devices are connected."
+    },
+    {
+        "question": "What is a laptop warranty?",
+        "answer": "A laptop warranty is a manufacturer or seller promise to repair or replace certain hardware faults during a stated time period."
+    },
+    {
+        "question": "How do I choose a laptop screen size?",
+        "answer": "Choose a 13 or 14 inch laptop for portability, a 15 inch laptop for balanced use, or a 16 inch or larger laptop for more workspace."
+    },
+    {
+        "question": "What is a webcam used for?",
+        "answer": "A webcam is used for video calls, online meetings, online classes, and recording video."
+    },
+    {
+        "question": "What is Bluetooth?",
+        "answer": "Bluetooth is a short-range wireless technology used to connect devices such as headphones, keyboards, mice, and speakers."
+    },
+    {
+        "question": "Why is battery life important?",
+        "answer": "Good battery life allows a laptop to be used longer without charging, which is useful for students attending lectures and working away from power outlets."
+    },
+    {
+        "question": "What is the difference between a desktop and a laptop?",
+        "answer": "A desktop is larger, usually easier to upgrade, and may offer more performance for the price. A laptop is portable and includes a screen, keyboard, battery, and trackpad."
+    },
+    {
+        "question": "What should I do if my laptop will not turn on?",
+        "answer": "Check the charger and power outlet, hold the power button for several seconds, disconnect external devices, and contact a technician if the issue continues."
+    },
+    {
+        "question": "What is a keyboard backlight?",
+        "answer": "A keyboard backlight illuminates the keys, making them easier to see in low-light environments."
+    },
+    {
+        "question": "What is the purpose of a laptop cooling pad?",
+        "answer": "A cooling pad improves airflow under a laptop and may help reduce heat during demanding tasks."
+    },
+    {
+        "question": "What is an external hard drive?",
+        "answer": "An external hard drive is a portable storage device used to store files, create backups, or move large files between computers."
+    },
+    {
+        "question": "What is a refurbished laptop?",
+        "answer": "A refurbished laptop is a previously owned or returned device that has been inspected, repaired if needed, and tested before being sold again."
+    },
+    {
+        "question": "How can I protect my laptop from viruses?",
+        "answer": "Keep software updated, use security software, avoid suspicious downloads, do not open unknown links, and back up important files."
+    },
+    {
+        "question": "What is an HDMI port used for?",
+        "answer": "An HDMI port sends video and audio from a laptop or desktop to a monitor, television, or projector."
+    }
+]
