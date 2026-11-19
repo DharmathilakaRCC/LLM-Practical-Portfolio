@@ -82,14 +82,13 @@ One limitation is that the dataset was small. More question-answer pairs, more t
 
 | Evidence | Screenshot |
 | --- | --- |
-| GPU name and memory | ![GPU check](<screenshots/L4 ss1-gpu.png>) |
-| Computer-shop dataset | ![Dataset](<screenshots/L4 ss2-dataset.png>) |
-| Original model answers | ![Base model answers](<screenshots/L4 ss3-base-model.png>) |
-| Fine-tuning output | ![Training](<screenshots/L4 ss4-training.png>) |
-| Fine-tuning loss graph | ![Loss graph](<screenshots/L4 ss5-loss-graph.png>) |
-| Fine-tuned model answers | ![Fine-tuned model](<screenshots/L4 ss6-fine-tuned-model.png>) |
-| Base-model and fine-tuned-model comparison | ![Comparison](<screenshots/L4 ss7-comparison.png>) |
-| Saved adapter and result files | ![Saved files](<screenshots/L4 ss8-saved-files.png>) |
+| GPU name and memory | ![GPU check](<screenshots/L4 ss1.png>) |
+| Computer-shop dataset | ![Dataset](<screenshots/L4 ss2.png>) |
+| Original base-model answers | ![Base model answers](<screenshots/L4 ss3.png>) |
+| Fine-tuning output and loss values | ![Training](<screenshots/L4 ss4.png>) |
+| Fine-tuning loss graph and fine-tuned answer | ![Loss graph](<screenshots/L4 ss5.png>) |
+| Base-model and fine-tuned-model comparison | ![Comparison](<screenshots/L4 ss6.png>) |
+| Saved adapter and result files | ![Saved files](<screenshots/L4 ss8.png>) |
 
 ## Learning outcomes
 
