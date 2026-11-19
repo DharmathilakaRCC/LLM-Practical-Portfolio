@@ -1,0 +1,19 @@
+ORIGINAL MODEL - 2 LAYERS
+============================================================
+
+Once upon a timengeand nt thithale shiy tor theener thene ghel caingfidare ly ars to a the walre at the arr the aris. s finthed avedigerond tand. wawar sewasan, smok h He wantond Singeindt The thed toswaw waci s ind pe thandus anfrit tle the ain. trcvether wounerled, Thed Shelr Lin Thar t ay d wand mee ove ingey, o
+
+============================================================
+
+EXPERIMENT MODEL - 1 LAYER
+============================================================
+
+Once upon a timed fury awlicrd we hetesand ofop pilithe hio tets ithas " f alig d t- g wim. widy ghe Thhe d the fangitous thirlarin lomind rthe the ghily the le aci ther d wabll thenghedly g whecpmy p lin hi nd arnd buprir as fouind foyondmound th it ang t the wim apous bekery d ther thooulle hind, rand cir fheee s
+
+============================================================
+
+MODEL COMPARISON
+Original validation loss: 2.3547
+Original perplexity: 10.54
+Experiment validation loss: 2.4087
+Experiment perplexity: 11.12

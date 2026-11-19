@@ -1,0 +1,12 @@
+{
+    "vocab_size": 70,
+    "block_size": 64,
+    "embedding_dim": 96,
+    "num_heads": 4,
+    "num_layers": 2,
+    "dropout": 0.1,
+    "epochs": 5,
+    "learning_rate": 0.0003,
+    "final_validation_loss": 2.3547394573688507,
+    "perplexity": 10.535383587520467
+}
