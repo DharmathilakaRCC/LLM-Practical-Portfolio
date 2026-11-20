@@ -1,0 +1,13 @@
+# Python virtual environment
+rag_env/
+
+# Local vector database and uploaded PDF copies
+chroma_db/
+documents/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Streamlit local settings
+.streamlit/
