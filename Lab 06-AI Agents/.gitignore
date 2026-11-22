@@ -1,0 +1,19 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+agent_env/
+venv/
+
+# Google Calendar credentials
+credentials.json
+token.json
+token.pickle
+
+# Local databases
+*.db
+
+# Environment variables
+.env
