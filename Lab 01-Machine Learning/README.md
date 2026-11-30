@@ -1,8 +1,8 @@
 # Lab 01: Sentiment Analysis Using Traditional Machine Learning
 
-## Laboratory session
+## Laboratory Session
 
-Lab 01 - Sentiment Analysis Using Traditional Machine Learning
+Lab 01 – Sentiment Analysis Using Traditional Machine Learning
 
 ## Objective
 
@@ -17,7 +17,7 @@ The dataset used was the **Sentiment Labelled Sentences** dataset from the UCI M
 
 Dataset source: [UCI Sentiment Labelled Sentences](https://archive.ics.uci.edu/dataset/331/sentiment%2Blabelled%2Bsentences)
 
-## Tasks and implementation
+## Tasks and Implementation
 
 The following steps were completed:
 
@@ -25,9 +25,9 @@ The following steps were completed:
 2. Combined the three datasets into one DataFrame.
 3. Checked the number of sentences and the balance of positive and negative labels.
 4. Created a `clean_text` column by:
-   - converting text to lowercase;
-   - removing punctuation and unnecessary characters;
-   - removing extra whitespace.
+   - Converting text to lowercase.
+   - Removing punctuation and unnecessary characters.
+   - Removing extra whitespace.
 5. Displayed positive and negative review examples.
 6. Found frequently occurring words in positive and negative reviews.
 7. Split the dataset into training data (80%) and testing data (20%).
@@ -37,12 +37,12 @@ The following steps were completed:
 11. Evaluated the model using accuracy, precision, recall, F1-score, a classification report, and a confusion matrix.
 12. Tested the trained model using new review sentences.
 
-## Results and evidence
+## Results and Evidence
 
 The model was evaluated using 600 test sentences.
 
 | Metric | Result |
-| --- | ---: |
+|---|---:|
 | Accuracy | 82.5% |
 | Precision | 81.2% |
 | Recall | 84.7% |
@@ -53,7 +53,7 @@ The model performed reasonably well overall. It identified positive reviews slig
 ### Screenshots
 
 | Evidence | Screenshot |
-| --- | --- |
+|---|---|
 | Dataset loading and label counts | ![Dataset loading](<screenshots/L1 ss1.png>) |
 | Original and cleaned text | ![Text preprocessing](<screenshots/L1 ss2.png>) |
 | Positive and negative review examples | ![Review examples](<screenshots/L1 ss3.png>) |
@@ -71,20 +71,21 @@ The word-frequency analysis showed that positive and negative reviews use differ
 
 The Logistic Regression model achieved an accuracy of 82.5%. This means it correctly predicted the sentiment of most test reviews. However, it still made some incorrect predictions. Mixed opinions, short reviews, sarcasm, and unfamiliar words can make sentiment classification more difficult.
 
-## Learning outcomes
+## Learning Outcomes
 
 Through this practical, I learned how to:
 
-- load and combine text datasets using Pandas;
-- clean and preprocess text for machine learning;
-- explore positive and negative sentiment data;
-- create Bag-of-Words and TF-IDF text representations;
-- split data into training and testing sets;
-- train a Logistic Regression classification model;
-- evaluate a model using accuracy, precision, recall, F1-score, and a confusion matrix;
-- make predictions using new sentences.
+- Load and combine text datasets using Pandas.
+- Clean and preprocess text for machine learning.
+- Explore positive and negative sentiment data.
+- Create Bag-of-Words and TF-IDF text representations.
+- Split data into training and testing sets.
+- Train a Logistic Regression classification model.
+- Evaluate a model using accuracy, precision, recall, F1-score, and a confusion matrix.
+- Make predictions using new sentences.
 
 ## Files
 
-- `notebook/Lab01_Sentiment_Analysis.ipynb` - complete Jupyter notebook
-- `screenshots/` - screenshots showing the practical work and results
+- `data/raw/` – Original IMDb, Amazon, and Yelp datasets.
+- `notebook/Lab01_Sentiment_Analysis.ipynb` – Complete Jupyter notebook.
+- `screenshots/` – Screenshots showing the practical work and results.
