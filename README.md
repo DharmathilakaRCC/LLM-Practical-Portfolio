@@ -43,19 +43,29 @@ The final reflection summarises my learning experiences, challenges, technical s
 
 [Read Final Reflection](./Final-Reflection.md)
 
+## Appendix – Generative AI Declaration
+
+The completed Student Declaration of AI Tool Use for this assessment is included in the Appendix.
+
+[View Generative AI Declaration](./Appendix/Generative_AI_Declaration.pdf)
+
 ## Repository Structure
 
 ```text
 LLM-Practical-Portfolio/
 │
 ├── README.md
+├── Final-Reflection.md
+│
+├── Appendix/
+│   └── Generative_AI_Declaration.pdf
+│
 ├── Lab 01-Machine Learning/
 ├── Lab 02-AI Everyday Challenges/
 ├── Lab 03-Tiny Transformer/
 ├── Lab 04-Fine Tuning LoRA/
 ├── Lab 05-Corrective-Evidence-Verified-RAG/
-├── Lab 06-AI Agents/
-└── Final-Reflection.md
+└── Lab 06-AI Agents/
 ```
 
 ## Acknowledgement
