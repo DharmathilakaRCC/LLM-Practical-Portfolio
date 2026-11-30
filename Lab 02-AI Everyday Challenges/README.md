@@ -135,7 +135,9 @@ This distinction is important when evaluating the actual implementation against 
 
 The group produced a FoodLoop product concept, an interactive web prototype and a presentation explaining the proposed system.
 
-The following project files provide supporting evidence:
+### 8.1 Project Files
+
+The following files provide supporting evidence:
 
 | File | Description |
 |---|---|
@@ -143,7 +145,7 @@ The following project files provide supporting evidence:
 | `README.md` | Prototype description and technical limitations |
 | `FoodLoop_presentation_2-4_min.pptx` | Group presentation |
 
-### Repository Evidence Structure
+### 8.2 Repository Evidence Structure
 
 The supporting files are organised as follows:
 
@@ -155,24 +157,51 @@ The supporting files are organised as follows:
 
 **Prototype:** [View FoodLoop Prototype](./prototype/index.html)
 
-**Prototype Screenshots:** [View All Screenshots](./screenshots/)
+**All Screenshots:** [Open Screenshot Folder](./screenshots/)
 
-### Screenshot Evidence
+### 8.3 Screenshot Evidence
 
-The following screenshots demonstrate the main prototype features:
+The following screenshots demonstrate the main features and functionality of the FoodLoop prototype.
 
-| Screenshot | Description |
-|---|---|
-| 01-home.png | FoodLoop home page |
-| 02-inventory.png | Food inventory |
-| 03-add-food.png | Adding food items |
-| 04-recipes.png | Recipe suggestions |
-| 05-marketplace.png | Surplus food marketplace |
-| 06-insights.png | Food consumption insights |
-| 07-reminders.png | Food expiry reminders |
-| 08-csv-export.png | CSV export functionality |
-| 09-prototype-overview.png | Overall prototype |
-| 10-prototype-readme.png | Prototype documentation |
+#### 1. Home Page
+
+![FoodLoop Home Page](./screenshots/01-home.png)
+
+#### 2. Food Inventory
+
+![Food Inventory](./screenshots/02-inventory.png)
+
+#### 3. Adding Food Items
+
+![Adding Food Items](./screenshots/03-add-food.png)
+
+#### 4. Recipe Suggestions
+
+![Recipe Suggestions](./screenshots/04-recipes.png)
+
+#### 5. Surplus Food Marketplace
+
+![Food Marketplace](./screenshots/05-marketplace.png)
+
+#### 6. Food Consumption Insights
+
+![Food Consumption Insights](./screenshots/06-insights.png)
+
+#### 7. Food Expiry Reminders
+
+![Food Expiry Reminders](./screenshots/07-reminders.png)
+
+#### 8. CSV Export
+
+![CSV Export](./screenshots/08-csv-export.png)
+
+#### 9. Prototype Overview
+
+![Prototype Overview](./screenshots/09-prototype-overview.png)
+
+#### 10. Prototype Documentation
+
+![Prototype Documentation](./screenshots/10-prototype-readme.png)
 
 ## 9. Final Presentation
 
