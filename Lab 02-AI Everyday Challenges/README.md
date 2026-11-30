@@ -38,7 +38,9 @@ The main goal is to encourage responsible food consumption by combining food inv
 
 ### 5.1 Food Inventory Management
 
-Users can add groceries through photos, gallery selection or manual entry. They can manage food quantities and best-before dates.
+Users can add grocery items manually or select images from their device. They can manage food quantities and best-before dates.
+
+Automatic food recognition and barcode scanning are proposed features but are not implemented in the current prototype.
 
 ### 5.2 Food Consumption and Waste Tracking
 
@@ -50,15 +52,21 @@ The application provides in-app reminders for food approaching its best-before d
 
 ### 5.4 Recipe Suggestions
 
-Users can explore recipe suggestions based on ingredients available in their food inventory.
+Users can explore built-in recipe suggestions based on ingredients available in their food inventory.
+
+A connected LLM-based recipe assistant is proposed as a future enhancement.
 
 ### 5.5 Purchase Recommendations
 
-Historical food usage and waste information can support recommendations for future purchasing quantities and help users avoid unnecessary purchases.
+The prototype provides rule-based shopping recommendations using food usage and waste information.
+
+A trained machine learning model for predicting food-waste patterns and recommending future purchasing quantities is proposed as a future enhancement.
 
 ### 5.6 Surplus Food Marketplace
 
-Users can create listings for suitable surplus food so that other people can purchase or share it.
+Users can create sample listings for suitable surplus food so that other people can purchase or share it.
+
+The current marketplace is a prototype demonstration and does not include a connected backend or real buyer-seller messaging.
 
 ### 5.7 Food Log Export
 
@@ -68,7 +76,7 @@ Users can export their food records in CSV format for further analysis.
 
 The FoodLoop concept explores how generative AI and machine learning can help address everyday food-waste challenges.
 
-The proposed application includes an LLM-based recipe assistant that can suggest recipes using ingredients available in the user's inventory.
+The proposed application includes an LLM-based recipe assistant that could suggest recipes using ingredients available in the user's inventory.
 
 The concept also introduces additional AI and machine-learning components:
 
@@ -77,7 +85,7 @@ The concept also introduces additional AI and machine-learning components:
 - A recommendation engine for suggesting suitable future purchasing quantities.
 - AI-supported recipe recommendations.
 
-These components demonstrate potential applications of AI in food management.
+These components demonstrate potential applications of AI in food management. However, they are proposed capabilities and are not fully integrated into the supplied working prototype.
 
 **Note:** The original LLM prompts and interaction records were not included in the supplied project materials. Therefore, the exact prompts and responses are not reproduced in this documentation.
 
@@ -114,6 +122,7 @@ The supplied prototype is a front-end demonstration that uses browser Local Stor
 The following features are proposed but are not integrated into the supplied working prototype:
 
 - Automatic AI-based food recognition.
+- Barcode scanning.
 - A connected LLM recipe assistant.
 - A trained Random Forest prediction model.
 - Cloud synchronisation.
@@ -136,12 +145,34 @@ The following project files provide supporting evidence:
 
 ### Repository Evidence Structure
 
-The supporting files are organised into the following folders:
+The supporting files are organised as follows:
 
-- `group-activity/` – Folder reserved for group activity documentation; no separate activity records were available.
-- `prototype/` – FoodLoop prototype files.
-- `screenshots/` – Screenshots demonstrating the FoodLoop prototype functionality and interface.
-- `presentation/` – Group presentation materials.
+- `presentation/` – Group presentation explaining the FoodLoop concept.
+- `prototype/` – Interactive FoodLoop web prototype and its documentation.
+- `screenshots/` – Ten screenshots demonstrating the prototype interface and functionality.
+
+**Presentation:** [View FoodLoop Presentation](./presentation/FoodLoop_presentation_2-4_min.pptx)
+
+**Prototype:** [View FoodLoop Prototype](./prototype/index.html)
+
+**Prototype Screenshots:** [View All Screenshots](./screenshots/)
+
+### Screenshot Evidence
+
+The following screenshots demonstrate the main prototype features:
+
+| Screenshot | Description |
+|---|---|
+| 01-home.png | FoodLoop home page |
+| 02-inventory.png | Food inventory |
+| 03-add-food.png | Adding food items |
+| 04-recipes.png | Recipe suggestions |
+| 05-marketplace.png | Surplus food marketplace |
+| 06-insights.png | Food consumption insights |
+| 07-reminders.png | Food expiry reminders |
+| 08-csv-export.png | CSV export functionality |
+| 09-prototype-overview.png | Overall prototype |
+| 10-prototype-readme.png | Prototype documentation |
 
 ## 9. Final Presentation
 
@@ -149,7 +180,7 @@ The group presentation explains FoodLoop as a personal food management applicati
 
 The presentation explains the main application workflow:
 
-1. **Record:** Add groceries using a photo, barcode or manual entry.
+1. **Record:** Add groceries manually or select an image from the device.
 2. **Track:** Monitor food quantities used and wasted.
 3. **Predict:** Explore how machine learning could identify food-waste patterns.
 4. **Recommend:** Suggest recipes and better future purchasing quantities.
