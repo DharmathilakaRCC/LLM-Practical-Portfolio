@@ -1,0 +1,33 @@
+{
+    "model_type": "TinyTransformer",
+    "status": "Reconstructed training run",
+    "dataset": "roneneldan/TinyStories",
+    "number_of_stories": 200,
+    "tokenization": "Character-level",
+    "vocab_size": 70,
+    "embedding_dimension": 96,
+    "attention_heads": 4,
+    "transformer_layers": 2,
+    "context_length": 64,
+    "dropout": 0.1,
+    "epochs": 5,
+    "training_iterations": 500,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003,
+    "training_losses": [
+        2.6744712471961973,
+        2.4695320248603823,
+        2.3910762667655945,
+        2.3488912105560305,
+        2.2944973945617675
+    ],
+    "validation_losses": [
+        2.7023263573646545,
+        2.50966739654541,
+        2.429279553890228,
+        2.3688647389411925,
+        2.316497504711151
+    ],
+    "final_validation_loss": 2.3299638986587525,
+    "perplexity": 10.277570492266417
+}
