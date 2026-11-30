@@ -47,7 +47,7 @@ The final reflection summarises my learning experiences, challenges, technical s
 
 The completed Student Declaration of AI Tool Use for this assessment is included in the Appendix.
 
-[View Generative AI Declaration](./Appendix/Generative_AI_Declaration.pdf)
+[View Generative AI Declaration](./Appendix/1.%20Generative_AI_Declaration.pdf)
 
 ## Repository Structure
 
@@ -58,7 +58,7 @@ LLM-Practical-Portfolio/
 ├── Final-Reflection.md
 │
 ├── Appendix/
-│   └── Generative_AI_Declaration.pdf
+│   └── 1. Generative_AI_Declaration.pdf
 │
 ├── Lab 01-Machine Learning/
 ├── Lab 02-AI Everyday Challenges/
